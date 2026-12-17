@@ -6,6 +6,7 @@
     "io.clockworklabs.sappy": "https://github.com/clockworklabs/SappyEvents.git#1.0.0",
     "com.clockworklabs.spacetimedbsdk": "https://github.com/clockworklabs/com.clockworklabs.spacetimedbsdk.git#v2.13.0",
     "com.coffee.ui-effect": "https://github.com/mob-sakai/UIEffect.git",
+    "com.coplaydev.unity-mcp": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#v10.3.0",
     "com.foxsterdev.devaccelerationsystem": "https://github.com/FoxsterDev/DevAccelerationSystem.git?path=DevAccelerationSystem/Assets/DevAccelerationSystem#1.0.1",
     "com.github-glitchenzo.nugetforunity": "https://github.com/GlitchEnzo/NuGetForUnity.git?path=/src/NuGetForUnity",
     "com.joshclose.csvhelper": "13.0.0",
